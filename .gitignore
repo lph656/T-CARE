@@ -1,0 +1,36 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime logs, lock files, and temporary GPU shards
+*.log
+*.out
+*.lock
+*.gpu*.json
+baselines/logs*/
+baselines/cache/
+
+# Local model caches (download via scripts/download_models.sh)
+huggingface_cache/
+models/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Experiment results (regenerable)
+outputs/

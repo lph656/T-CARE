@@ -1,0 +1,36 @@
+# Core PyTorch & HuggingFace stack
+torch==2.5.1
+transformers==4.45.2
+sentence-transformers>=3.0
+accelerate>=0.26,<2
+huggingface_hub>=0.24
+datasets>=2.16.1,<4
+
+# LLM / Graph RAG dependencies
+openai>=3.3.1,<4
+litellm==1.73.1
+networkx==3.4.2
+python_igraph==0.11.8
+pydantic>=2.10.4,<3
+tenacity==8.5.0
+tiktoken==0.7.0
+nest_asyncio
+
+# Baseline runtime dependencies (HyperGraphRAG / MemGraphRAG / Efficiency profiling)
+nano-vectordb
+xxhash
+hnswlib
+aiohttp
+psutil
+
+# Scientific computing & utilities
+numpy
+scipy
+pandas
+pyarrow
+tqdm
+einops
+boto3
+requests
+httpx>=0.27,<1
+filelock
