@@ -19,7 +19,6 @@ T-CARE 无需额外微调、无需追加在线大模型调用，检索后处理�
 - [5. T-CARE 实验复现（主实验 / 消融 / 效率）](#5-t-care-实验复现主实验--消融--效率)
 - [6. 9 种对比方法串行运行指南](#6-9-种对比方法串行运行指南)
 - [7. 已有实验结果目录与核心指标汇总](#7-已有实验结果目录与核心指标汇总)
-- [8. 上传 GitHub 指引](#8-上传-github-指引)
 
 ---
 
@@ -382,17 +381,3 @@ python3 -u baselines/adapters/run_ch4_dynamic_rag.py   --dataset tmr --top-k 5 -
 | **T-CARE (Ours)** | **This Repo** | **66.72** | **52.30** | **67.90** | **50.18** | **74.45** |
 
 ---
-
-## 8. 上传 GitHub 指引
-
-仓库中**所有单文件均小于 31 MB**（远低于 GitHub 50 MB 警告阈值与 100 MB 硬限制），且已通过 `.gitignore` 过滤日志、缓存与权重，可直接推送至 GitHub 仓库 `T-CARE`：
-
-```bash
-cd /hy-tmp/main/T-CARE   # Windows 下为 Z:\main\T-CARE
-git init
-git branch -M main
-git add .
-git commit -m "Initial release: T-CARE code, datasets, baselines, and full experimental results"
-git remote add origin https://github.com/<your-username>/T-CARE.git
-git push -u origin main
-```
